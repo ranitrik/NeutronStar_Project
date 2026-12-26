@@ -8,7 +8,7 @@ Equinox, IIT Guwahati — Perihelion Compact Objects Project (**Levels 1, 2, and
 - **Level 3 Track A (`03_Level3_TrackA_Tidal.ipynb`)**: Coupled $l=2$ quadrupolar tidal perturbation ODE (`src/tidal.py`) for Love number $k_2$, dimensionless deformability $\Lambda$, and GW170817 binary parameter $\tilde{\Lambda}(q)$.
 
 ## Key Results
-| EoS  | $M_{\max}$ [$M_{\\odot}$] | $R_{1.4}$ [km] | L2 Obs. | Causality | $\Lambda_{1.4}$ | $\tilde{\Lambda}_{q=1}$ |
+| EoS  | $M_{\max}$ [M_sun] | $R_{1.4}$ [km] | L2 Obs. | Causality | $\Lambda_{1.4}$ | $\tilde{\Lambda}_{q=1}$ |
 |------|------------------------|----------------|---------|-----------|-----------------|-------------------------|
 | SLy4 | 2.0485 | 11.68 | PASS | MARGINAL (causal) | 295.69 | 354.24 |
 | APR4 | 2.1880 | 11.29 | PASS | ACAUSAL BEFORE_MMAX | 247.53 | 293.90 |

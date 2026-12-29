@@ -7,7 +7,7 @@
 
 End-to-end computational general-relativistic astrophysics codebase for the **Equinox, IIT Guwahati — Perihelion Compact Objects Project**. It builds from hydrostatic equilibrium in polytropic stars (**Level 1**), to realistic tabulated nuclear equations of state and mass–radius screening (**Level 2**), to quadrupolar metric perturbations, tidal deformability, and GW170817 binary constraints (**Level 3 Track A**).
 
-**Author:** Ranit Sen (B.Sc. Physics Honours with Research, RKMVCC)  
+**Author:** Ranit Sen (B.S. Physics Honours with Research, RKMVCC)  
 **Program:** Equinox, IIT Guwahati — Perihelion Compact Objects Project
 
 ---
@@ -93,9 +93,8 @@ NeutronStar_Project/
 └── report/
     └── <compiled project report PDF>
 
----
 
-## Author & Attribution
+ Author & Attribution
 
 - **Author:** Ranit Sen
 - **Affiliation:** Department of Physics, Ramakrishna Mission Vivekananda Centenary College (RKMVCC), Rahara

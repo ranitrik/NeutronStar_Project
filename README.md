@@ -91,12 +91,14 @@ NeutronStar_Project/
 │   ├── fig_L3a_gw170817_binary.png
 │   └── fig_L3a_diagnostics.png
 └── report/
-    └── <compiled project report PDF>
+    └── <compiled project report PDF> ```
 
+---
 
- Author & Attribution
+## Author & Attribution
 
 - **Author:** Ranit Sen
 - **Affiliation:** Department of Physics, Ramakrishna Mission Vivekananda Centenary College (RKMVCC), Rahara
 - **Project Context:** Equinox, IIT Guwahati — Perihelion Compact Objects Project (`ranitrik/NeutronStar_Project`)
+
 
